@@ -138,7 +138,7 @@
                 </template>
               </v-list-item>
 
-              <v-list-item v-if="taskStore.activityLog.length === 0">
+              <v-list-item v-if="!taskStore.activityLog || taskStore.activityLog.length === 0">
                 <v-list-item-title>Нет активности</v-list-item-title>
               </v-list-item>
             </v-list>

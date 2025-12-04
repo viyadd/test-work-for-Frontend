@@ -1,5 +1,5 @@
 // src/composables/useFormatters.ts
-import type { TaskInterface } from "@/types/task.interface";
+import type { ActivityLogItem } from "@/types/task.interface";
 
 /**
  * Composable, предоставляющий общие функции форматирования.
@@ -25,7 +25,7 @@ export function useFormatters() {
   /**
    * Получает иконку и цвет на основе действия в журнале.
    */
-  const getLogDetails = (action: TaskInterface["action"]) => {
+  const getLogDetails = (action: ActivityLogItem["action"]) => {
     switch (action) {
       case "added":
         return {
